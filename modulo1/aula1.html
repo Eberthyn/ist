@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="stylesheet" href="../assets/css/curso.css">
+</head>
+
+<body>
+  <curso-pagina>
+    <h1>Introdução ao HIV: o vírus, sua estrutura e dados epidemiológicos</h1>
+
+    <p>O Vírus da Imunodeficiência Humana, mais conhecido como HIV (do inglês <i>Human Immunodeficiency Virus</i>), é um
+      retrovírus que compromete o sistema imunológico, especificamente os linfócitos T-CD4+, células que desempenham
+      papel fundamental na defesa do organismo contra infecções.</p>
+    <p>A infecção por HIV, se não tratada, pode levar ao desenvolvimento da Síndrome da Imunodeficiência Adquirida
+      (AIDS), caracterizada por uma imunossupressão grave e vulnerabilidade a infecções oportunistas e neoplasias
+      específicas.</p>
+
+    <h2>O vírus</h2>
+    <p>O estudo do vírus permite que você conheça alguns fundamentos que auxiliam na interpretação dos testes
+      diagnósticos e ampliam a compreensão sobre a patogenia. O HIV é uma partícula viral esférica, com diâmetro entre
+      100 e 120 nanômetros, pertencente ao gênero <i>Lentivirus</i> e à família <i>Retroviridae</i>. Ele possui um
+      núcleo que contém duas cópias (“fitas”) de RNA de cadeia simples, envoltas por uma camada proteica chamada
+      nucleocapsídeo, um capsídeo e um envelope externo composto por uma bicamada fosfolipídica.</p>
+
+    <curso-figura ampliar
+      titulo="Representação esquemática da partícula viral com identificação das principais proteínas estruturais e do envelope"
+      src="img/a1-estrutura-hiv.webp"
+      alt="Esquema da partícula do HIV com gp120 e gp41 no envelope, membrana viral, cerne, RNA, transcriptase reversa (TR), integrase (IN), antígeno do capsídeo (AC), antígeno da matriz (AM), nucleocapsídeo (NC) e proteína viral R."
+      fonte="Adaptada de Bukrinsky (2010)">
+      <p class="figura__nota">AM = antígeno da matriz / AC = antígeno do capsídeo / TR = transcriptase reversa / IN =
+        moléculas de integrase / NC = nucleocapsídeo / Ptn R = proteína viral R</p>
+    </curso-figura>
+
+    <p>Existem dois tipos principais: HIV-1 e HIV-2. O HIV-1 predomina globalmente, enquanto o HIV-2 apresenta menor
+      transmissibilidade e distribuição geográfica mais restrita, concentrando-se na África Ocidental. A classificação
+      do HIV baseia-se na análise filogenética de sequências nucleotídicas virais. Atualmente, essa classificação é
+      estruturada de forma hierárquica, compreendendo os níveis de tipo, grupo, subtipo, sub-subtipo e formas
+      recombinantes. O HIV-1 e o HIV-2 constituem tipos distintos do vírus, apresentando maior distância filogenética
+      entre si. Essa relação é ilustrada na figura a seguir:</p>
+
+    <curso-figura ampliar titulo="Representação esquemática da classificação do HIV" src="img/a1-classificacao-hiv.webp"
+      alt="Árvore de classificação do HIV: tipos HIV-1 e HIV-2; grupos M, N, O e P do HIV-1 e A a H do HIV-2; subtipos e formas recombinantes do grupo M (A, B, C, D, F, G, H, J, K, CRF/URF); sub-subtipos F1, F2 e A1 a A5."
+      fonte="CVF, adaptado de DIAHV/SVS/MS">
+      <p class="figura__nota">* Inclui B (GPPR), B’ (GPGQ) e B” (GWGR)</p>
+    </curso-figura>
+
+    <p>No Brasil, o HIV-1 é predominante, enquanto o HIV-2 é incomum. A infecção pelo HIV-2 deve ser considerada em
+      indivíduos com vínculos epidemiológicos com a África Ocidental ou mediante resultados laboratoriais atípicos. É
+      importante mencionar que o HIV-1 apresenta elevada diversidade genética, sendo classificado em diferentes subtipos
+      (A, B, C, D, F, G, H, J e K) e formas recombinantes, com distribuição variável entre as diferentes regiões do
+      país.</p>
+
+    <h2>Componentes principais do genoma do HIV</h2>
+    <p>O HIV possui um genoma composto por duas cópias de RNA de cadeia simples. Esse genoma contém três genes
+      principais:</p>
+    <ul class="lista-setas">
+      <li><strong>1. <i>gag</i>:</strong> codifica proteínas estruturais virais, incluindo proteínas da matriz, do
+        capsídeo e nucleocapsídeo, como p6, p9, p17 e p24.</li>
+      <li><strong>2. <i>pol</i>:</strong> codifica enzimas essenciais para a replicação viral, como a
+        <strong>transcriptase reversa, integrase e protease</strong>.
+      </li>
+      <li><strong>3. <i>env</i>:</strong> codifica glicoproteínas (gp) do envelope viral, como <strong>gp160, gp120 e
+          gp41</strong>, que são fundamentais para a ligação e entrada do vírus nas células hospedeiras.</li>
+    </ul>
+    <p>As glicoproteínas gp120 e gp41 são expressas no envelope viral e possibilitam a ligação ou entrada do HIV na
+      célula humana, desempenhando papéis fundamentais no estabelecimento da infecção por HIV:</p>
+    <ul class="lista-setas">
+      <li><strong>gp120:</strong> responsável pela ligação aos receptores CD4 e correceptores nas células hospedeiras.
+      </li>
+      <li><strong>gp41:</strong> facilita a fusão do envelope viral com a membrana celular, permitindo a entrada do
+        vírus na célula.</li>
+    </ul>
+    <p>O HIV também possui genes reguladores e acessórios (<i>tat, rev, nef, vif, vpr, vpu</i>), que participam da
+      replicação viral e modulação da célula hospedeira. A figura adiante ilustra essa estrutura e suas principais
+      funções.</p>
+
+    <curso-figura larga titulo="Organização do Genoma do HIV" src="img/a1-genoma-hiv.webp"
+      alt="Infográfico do genoma do HIV: LTR, gag, pol, env e os genes tat, rev, nef, vif, vpr e vpu. Gag produz as proteínas estruturais p24 (capsídeo) e p17 (matriz) a partir da p55; Pol produz a transcriptase reversa (p66/p51), a integrase (p31) e a protease (p10); Env produz as glicoproteínas gp120 e gp41 a partir da gp160."
+      fonte="CVF, adaptado do autor (2026)">
+      <p class="figura__nota">Organização do genoma do HIV-1 e seus principais produtos gênicos. O gene <i>gag</i>
+        codifica as proteínas estruturais do vírus (como p24 e p17); o gene <i>pol</i> codifica as enzimas essenciais
+        para a replicação viral (transcriptase reversa, integrase e protease); e o gene <i>env</i> codifica as
+        glicoproteínas do envelope viral (gp120 e gp41), responsáveis pela ligação às células hospedeiras e pela fusão
+        da membrana viral. Os genes <i>tat, rev, nef, vif, vpr</i> e <i>vpu</i> exercem funções regulatórias e
+        acessórias, modulando a replicação viral e a interação do HIV com a célula hospedeira.</p>
+    </curso-figura>
+
+    <h3 class="subtitulo">Genes reguladores e acessórios</h3>
+    <p>Além dos genes principais, o HIV possui genes reguladores e acessórios que desempenham funções importantes:</p>
+    <ul class="lista-setas">
+      <li><strong><i>tat</i>:</strong> ativa a transcrição de genes provirais do HIV.</li>
+      <li><strong><i>rev</i>:</strong> transporta o RNA viral para o citoplasma para tradução.</li>
+      <li><strong><i>nef</i>:</strong> modifica a célula hospedeira para aumentar a replicação viral e reduzir sua
+        destruição pelo sistema imunológico.</li>
+      <li><strong><i>vpu</i>:</strong> auxilia na montagem e liberação dos vírions.</li>
+      <li><strong><i>vpr</i>:</strong> facilita a integração do DNA viral no núcleo da célula hospedeira.</li>
+      <li><strong><i>vif</i>:</strong> estabiliza o DNA do HIV e facilita seu transporte para o núcleo.</li>
+    </ul>
+
+    <h3 class="subtitulo">Ciclo replicativo do HIV</h3>
+    <p>O ciclo replicativo do HIV pode ser dividido em várias etapas.</p>
+    <ol class="lista-numerada">
+      <li><strong>Ligação e entrada:</strong> o HIV se liga aos receptores CD4 e correceptores (CCR5 ou CXCR4) na
+        superfície da célula hospedeira.</li>
+      <li><strong>Fusão:</strong> o envelope viral se funde com a membrana celular, permitindo a entrada do
+        nucleocapsídeo.</li>
+      <li><strong>Transcrição reversa:</strong> a transcriptase reversa converte o RNA viral em DNA.</li>
+      <li><strong>Integração:</strong> a integrase insere o DNA viral no genoma da célula hospedeira.</li>
+      <li><strong>Transcrição e tradução:</strong> o DNA viral integrado é transcrito em RNA e traduzido em proteínas
+        virais.</li>
+      <li><strong>Montagem e liberação:</strong> as proteínas virais e o RNA se reúnem para formar novos vírions, que
+        são liberados da célula hospedeira.</li>
+    </ol>
+    <p>Conhecer o ciclo replicativo do HIV é fundamental para entender os diferentes marcadores da infecção, como RNA
+      viral, antígeno p24 e anticorpos anti-HIV. Esses marcadores começam a ser detectados em diferentes momentos após a
+      infecção, o que influencia diretamente os métodos de diagnóstico e a escolha do fluxograma mais adequado, de
+      acordo com a fase de infecção pelo HIV.</p>
+
+    <curso-figura larga titulo="Ciclo de replicação do HIV na célula hospedeira" src="img/a1-ciclo-replicacao.webp"
+      alt="Ilustração do ciclo do HIV em um linfócito T CD4+: 1. ligação da gp120 ao CD4 e aos correceptores; 2. fusão e entrada; 3. transcrição reversa do RNA em DNA; 4. integração do DNA viral no núcleo; 5. transcrição e tradução em poliproteínas; 6. montagem e maturação; 7. brotamento e maturação de nova partícula viral."
+      fonte="Elaborada pelo autor (2026). Imagem gerada com auxílio de IA"></curso-figura>
+
+    <h2>Transmissão e estabelecimento da infecção</h2>
+    <p>O HIV é transmitido por meio de contato com fluidos corporais contendo concentração suficiente do vírus, como
+      sangue, sêmen, secreções vaginais, secreções retais e leite materno.</p>
+    <p>A transmissão sexual, que ocorre após a exposição ao HIV livre ou associado a células no sêmen ou superfícies
+      mucosas genitais, é a via globalmente mais comum de transmissão da infecção. Outras vias incluem compartilhamento
+      de seringas, <curso-termo><strong>transmissão vertical</strong><curso-definicao><strong>Transmissão
+            vertical</strong> é a transmissão do HIV da pessoa gestante para a criança durante a gestação, o parto ou a
+          amamentação, quando medidas de prevenção não são adotadas. Essa é a principal via de infecção pelo HIV na
+          população infantil.</curso-definicao></curso-termo> e, mais raramente,
+      transfusão de sangue.</p>
+    <p>A prevenção da transmissão vertical depende de um conjunto de ações iniciadas ainda no pré-natal, incluindo
+      testagem para HIV em momentos oportunos, início imediato de terapia antirretroviral para gestantes com diagnóstico
+      da infecção pelo HIV, adoção das condutas recomendadas durante o parto, profilaxia do recém-nascido e
+      contraindicação da amamentação, com oferta de alternativas seguras para a alimentação da criança. Quando essas
+      medidas são realizadas de forma adequada, o risco de transmissão é reduzido para menos de 1%.</p>
+    <p>A fase de infecção aguda está associada a 25-50% das transmissões do HIV. Nesse período, frequentemente as
+      pessoas não sabem do diagnóstico de infecção e apresentam alta replicação viral. De forma geral, a transmissão
+      ocorre com maior frequência durante os três primeiros meses da infecção.</p>
+    <p>O risco estimado de transmissão durante a relação sexual anal receptiva com ejaculação com uma pessoa vivendo com
+      HIV sem uso da terapia antirretroviral é elevado. Fatores que podem aumentar o risco de transmissão incluem
+      presença de outras infecções sexualmente transmissíveis (IST) e, além da fase aguda, também estágio tardio da
+      infecção pelo HIV com carga viral elevada.</p>
+    <p>Fatores que reduzem o risco de transmissão incluem uso da TARV em pessoas que vivem com HIV, uma vez que
+      evidências robustas demonstram que a carga viral indetectável por mais de seis meses não apresenta riscos para
+      transmissão sexual do HIV (o conceito de Indetectável = Intransmissível, popularmente conhecido como
+      <curso-termo><strong>I = I</strong><curso-definicao><strong>O conceito I = I</strong> (Indetectável =
+          Intransmissível) baseia-se em evidências científicas robustas que demonstram que pessoas vivendo com HIV, em
+          uso regular da TARV e com carga viral sustentadamente indetectável, não transmitem o vírus por via sexual.
+          Robustos estudos internacionais não registraram nenhum caso de transmissão sexual entre parceiros quando a
+          pessoa vivendo com HIV mantinha supressão viral estável. Por esse motivo, organizações internacionais e
+          autoridades de saúde, incluindo a Organização Mundial da Saúde (OMS), reconhecem que a carga viral
+          indetectável está associada a risco zero de transmissão sexual do HIV. Além de promover a saúde da pessoa
+          vivendo com HIV/Aids (PVHA), a TARV constitui uma das mais importantes estratégias de prevenção combinada,
+          contribuindo para a redução do estigma e para o enfrentamento da epidemia.</curso-definicao></curso-termo>),
+      desde que a pessoa continue seu tratamento de forma regular.</p>
+    <p>Também sabemos que o uso de profilaxias biomédicas para prevenção da infecção por HIV, incluindo tanto a
+      profilaxia pré-exposição (PrEP) quanto a profilaxia pós-exposição (PEP), contribui de forma significativa para
+      reduzir a chance de uma pessoa adquirir infecção por HIV. De forma geral, uma conversa tranquila e livre de
+      julgamentos entre o usuário e profissional de saúde sobre práticas sexuais e formas de prevenção pode contribuir
+      para a identificação de pessoas com maior vulnerabilidade e, assim, auxiliar a tomada de decisão em relação aos
+      exames diagnósticos para detecção da infecção (cujos métodos podem variar de acordo com o estágio da infecção),
+      além de possibilitar orientações adequadas referentes à prevenção combinada do HIV e outras IST.</p>
+
+    <h2>Dados epidemiológicos no Brasil</h2>
+    <p>Em 2025, o Brasil completou 40 anos de resposta ao HIV/aids, com avanços importantes na vigilância, cuidado e
+      resultados em saúde. De acordo com o <i>Boletim Epidemiológico HIV/Aids</i> publicado em 2025, houve estabilidade
+      com discreto aumento na detecção de casos de infecção por HIV, provavelmente refletindo ampliação da testagem
+      (Brasil, 2025).</p>
+    <p>No total acumulado (1980-2025), foram identificadas 1,67 milhão de pessoas vivendo com HIV/Aids (PVHA) e mais de
+      400 mil óbitos por aids. As evidências indicam que a testagem rápida, quando acompanhada de orientações adequadas
+      e realizada de forma integrada entre diferentes níveis de atenção, constitui estratégia fundamental para o
+      diagnóstico precoce em todas as faixas etárias e redução da transmissão, incluindo a transmissão vertical.</p>
+    <p>Os dados do <i>Boletim Epidemiológico</i> (2025) apontam também para redução de casos em gestantes e crianças
+      expostas, demonstrando que o Brasil avançou no controle da transmissão vertical do HIV (transmissão mãe-filho). Em
+      2025, o Brasil conquistou a certificação da eliminação da transmissão vertical do HIV como problema de Saúde
+      Pública. Isso significa que, no período avaliado, o Brasil manteve a taxa de transmissão vertical abaixo de 2% e a
+      incidência da infecção em crianças abaixo de 0,5 caso por mil nascidos vivos. De forma geral, isso significa que o
+      país interrompeu, de forma sustentada, a infecção de bebês durante a gestação, o parto ou a amamentação, atingindo
+      integralmente as metas internacionais e sendo certificado pela OMS devido à eliminação da transmissão vertical do
+      HIV como problema de Saúde Pública. O país também atingiu mais de 95% de cobertura em pré-natal, testagem para HIV
+      e oferta de tratamento às gestantes que vivem com o vírus, ressaltando avanços programáticos importantes na área
+      de cuidado e prevenção ao HIV (Brasil, 2025).</p>
+    <p>Além da ampliação da testagem, houve melhora nos indicadores de início precoce da TARV, maiores taxas de
+      supressão viral e redução de casos definidores de aids e mortalidade relacionada. No entanto, desafios
+      persistentes incluem um percentual significativo de diagnósticos tardios, isto é, quando a pessoa já apresenta
+      imunossupressão avançada (CD4 &lt; 350 células/mm³ ou doença definidora de aids) no momento do diagnóstico da
+      infecção por HIV. Além disso, temos taxas consideráveis de pessoas que descontinuam o seguimento, com
+      desigualdades regionais e sociais marcantes sustentando esses números.</p>
+
+    <curso-nota>
+      <p>O Brasil tem apresentado redução sustentada nos casos de aids e na mortalidade relacionada ao HIV/aids. Ao
+        mesmo tempo, o aumento no número de diagnósticos de infecção por HIV reflete, em grande medida, a ampliação do
+        acesso à testagem e o fortalecimento das estratégias de diagnóstico, evidenciando o papel central da testagem na
+        resposta à epidemia. Apesar desses avanços, estima-se que cerca de um terço das pessoas diagnosticadas com HIV
+        no Brasil ainda receba o diagnóstico em fase tardia da infecção, já com comprometimento imunológico
+        significativo e maior risco de adoecimento. Esse cenário reforça a necessidade de ampliar o acesso à testagem
+        regular, especialmente entre populações em situação de maior vulnerabilidade para aquisição do HIV e de outras
+        IST. Além disso, destaca a importância de promover a oferta rotineira e oportuna da testagem para todas as
+        pessoas sexualmente ativas, favorecendo o diagnóstico precoce, o início oportuno do tratamento e a interrupção
+        das cadeias de transmissão.</p>
+    </curso-nota>
+
+    <p>No Brasil, a epidemia de HIV permanece concentrada, isto é, mantém baixa prevalência na população geral, mas com
+      alta concentração de casos em grupos vulnerabilizados e territórios específicos. De forma geral, no Brasil temos
+      uma epidemia que avança na população mais jovem, com aumento dos diagnósticos sobretudo na população com faixa
+      etária entre 15 e 24 anos; nas pessoas racializadas. Além disso, pessoas negras majoritariamente concentram
+      maiores taxas de novas infecções e mortalidade por aids. Entre minorias sexuais e de gênero, registramos uma
+      epidemia concentrada entre homens que fazem sexo com homens (HSH), travestis e mulheres trans. É importante
+      ressaltar que a ausência de dados populacionais sobre infecção por HIV entre pessoas trans nos sistemas de
+      vigilância reforça a discrepância entre a carga real da epidemia nessa população, assim como sua representação nos
+      dados oficiais.</p>
+
+    <curso-caixa tipo="refletir">
+      <p>A invisibilidade estatística de mulheres trans e travestis nos sistemas de vigilância epidemiológica contrasta
+        com a reconhecida vulnerabilidade dessa população ao HIV, representando um importante desafio para a construção
+        de respostas mais equitativas e efetivas. Embora o monitoramento clínico seja uma ferramenta fundamental para
+        subsidiar a tomada de decisão e orientar o planejamento das ações de saúde relacionadas ao HIV e à aids, ainda
+        há importantes limitações na produção de informações sobre alguns grupos populacionais. No caso de mulheres
+        trans e travestis, não dispomos de estimativas populacionais robustas que permitam determinar com precisão a
+        prevalência de infecção por HIV em âmbito nacional. Grande parte do conhecimento disponível provém de estudos
+        específicos desenvolvidos para alcançar essa população, frequentemente por meio de estratégias adaptadas às suas
+        realidades e contextos sociais. Tais estudos têm evidenciado uma carga desproporcional de infecção por HIV, ao
+        mesmo tempo em que revelam desafios persistentes relacionados ao acesso e à permanência nos serviços de saúde.
+        Estigma, discriminação, violência, exclusão social e barreiras institucionais podem dificultar o acesso oportuno
+        à prevenção, ao diagnóstico e ao tratamento, contribuindo para a sub-representação dessas pessoas nos sistemas
+        de informação em saúde. Nesse contexto, refletir sobre quem está visível, e também sobre quem permanece
+        invisível nos dados epidemiológicos, é essencial para fortalecer a vigilância, qualificar o cuidado e promover
+        respostas ao HIV que sejam verdadeiramente inclusivas e baseadas em equidade.</p>
+    </curso-caixa>
+
+    <p>Em 2026, o Ministério da Saúde publicou o primeiro boletim de monitoramento clínico do HIV entre a população
+      trans, mostrando taxas elevadas de descontinuação do tratamento entre travestis e mulheres trans. Trata-se de um
+      instrumento fundamental para subsidiar a tomada de decisão e orientar o planejamento das ações de saúde voltadas
+      para a resposta ao HIV nessa população.</p>
+  </curso-pagina>
+
+  <script src="../assets/js/curso.js"></script>
+</body>
+
+</html>

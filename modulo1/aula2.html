@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="stylesheet" href="../assets/css/curso.css">
+</head>
+
+<body>
+  <curso-pagina>
+    <h1>Diagnóstico de infecção por HIV: métodos e tecnologias</h1>
+
+    <p>Nesta aula abordaremos aspectos conceituais da resposta imunológica à infecção por HIV; apresentaremos a
+      classificação de Fiebig, utilizada para estadiar a infecção aguda a partir da detecção sequencial de marcadores
+      virológicos e sorológicos; discutiremos a importância do diagnóstico precoce da infecção por HIV; e, por fim,
+      apresentaremos os principais métodos diagnósticos disponíveis e a interpretação de testes complementares.</p>
+
+    <h2>A estrutura do vírus e a resposta imunológica do organismo contra o HIV</h2>
+    <p>Para compreender o diagnóstico de infecção por HIV, é importante conhecer a estrutura do vírus e a resposta
+      imunológica desencadeada após sua entrada no organismo. A interação entre o HIV e o sistema imunológico ocorre de
+      forma dinâmica e sequencial, determinando o aparecimento progressivo de diferentes marcadores da infecção. Nas
+      fases iniciais, a intensa replicação viral resulta na presença de RNA do HIV no sangue, seguida pelo aparecimento
+      do antígeno p24 e, posteriormente, pelo desenvolvimento de anticorpos específicos contra diferentes componentes
+      virais. Essa sequência temporal tem implicações diretas para a <strong>detecção da infecção e para a escolha e
+        interpretação dos diferentes métodos diagnósticos</strong>.</p>
+
+    <curso-figura ampliar titulo="Representação esquemática da estrutura do HIV-1" src="img/a2-estrutura-hiv1.webp"
+      alt="Esquema do HIV-1 indicando proteína de envelope (gp120), proteína transmembrana de envelope (gp41), matriz proteica (p17), membrana lipídica, protease (p10), capsídeo (p24), RNA, transcriptase reversa (p66, p51) e integrase (p31)."
+      fonte="DIAHV/SVS/MS">
+      <p class="figura__nota">Estrutura esquemática do HIV-1: representação dos principais componentes estruturais do
+        HIV-1, incluindo o envelope lipídico com as glicoproteínas gp120 e gp41, a matriz proteica (p17), o capsídeo
+        (p24), o material genético viral (RNA) e as enzimas essenciais para o ciclo replicativo do vírus, como
+        transcriptase reversa, integrase e protease.</p>
+    </curso-figura>
+
+    <p>Nesse contexto, algumas proteínas virais são particularmente importantes para o diagnóstico do HIV, sobretudo a
+      p24 e a gp160:</p>
+    <curso-acordeao>
+      <curso-item titulo="P24">
+        <p>O antígeno p24 é uma proteína estrutural do capsídeo do HIV, codificada pelo gene <i>gag</i>. Liberado na
+          corrente sanguínea durante replicação viral intensa, essa proteína do capsídeo viral (antígeno - Ag) é
+          detectada em testes que identificam simultaneamente anticorpos e antígeno, denominados popularmente como
+          testes de quarta geração. Sua presença no sangue é um marcador precoce e importante para o diagnóstico de
+          infecção aguda por HIV, antes da soroconversão (detecção de anticorpos). Essa proteína é detectável antes dos
+          anticorpos, mas com janela de positividade limitada, sendo superada em sensibilidade pelos testes moleculares
+          (TM) que permitem detecção mais precoce da infecção. Após o aparecimento dos anticorpos, os níveis de Ag
+          circulante diminuem progressivamente.</p>
+      </curso-item>
+      <curso-item titulo="GP160">
+        <p>A proteína precursora do envelope viral é clivada em gp120 e gp41, que são fundamentais para a entrada do
+          vírus nas células hospedeiras. A presença de anticorpos contra essas glicoproteínas é um dos principais
+          marcadores utilizados em testes sorológicos.</p>
+      </curso-item>
+    </curso-acordeao>
+
+    <p>Além das proteínas p24 e gp160, seus produtos de clivagem (gp120 e gp41) e outras proteínas virais também
+      apresentam importância diagnóstica, especialmente em testes confirmatórios e na caracterização do estágio da
+      infecção. A proteína p31, correspondente à integrase viral, apresenta particular importância na avaliação da
+      evolução da resposta sorológica ao HIV. Como os anticorpos anti-p31 surgem mais tardiamente do que os anticorpos
+      dirigidos contra proteínas do envelope e do capsídeo, a ausência de anticorpos anti-p31 sugere que a resposta
+      sorológica ainda está em uma fase mais precoce e, portanto, pode indicar uma infecção mais recente. Com a
+      progressão da resposta imunológica, os anticorpos anti-p31 tornam-se detectáveis. Essa característica é explorada
+      em alguns algoritmos laboratoriais para auxiliar na diferenciação entre infecção recente e infecção crônica.</p>
+    <p>Após a entrada no organismo, o HIV infecta células suscetíveis, especialmente linfócitos T-CD4+, e estabelece
+      rapidamente a replicação viral. O vírus dissemina-se para diferentes compartimentos do organismo e, nas primeiras
+      semanas após a infecção, ocorre intensa replicação viral, com aumento progressivo da carga viral e redução dos
+      linfócitos T-CD4+.</p>
+    <p>Essa fase inicial é acompanhada pela ativação da resposta imunológica do hospedeiro. A resposta celular,
+      especialmente mediada pelos linfócitos T-CD8+, desenvolve-se precocemente e exerce importante atividade antiviral,
+      contribuindo para a redução da viremia. Embora essa resposta não seja capaz de eliminar o HIV, participa do
+      controle inicial da replicação e do estabelecimento de um novo equilíbrio entre o vírus e o sistema imunológico.
+      Paralelamente, desenvolve-se a resposta humoral, com produção progressiva de anticorpos dirigidos contra
+      diferentes componentes virais. Os anticorpos podem reconhecer proteínas do envelope, como gp120 e gp41, e
+      proteínas internas, como p24. O desenvolvimento dessa resposta ocorre de forma progressiva e é fundamental para a
+      detecção da infecção por meio de testes sorológicos. Clique nas abas e veja como ocorre a resposta celular e a
+      humoral.</p>
+
+    <curso-abas>
+      <curso-item titulo="Resposta celular">
+        <ul>
+          <li>Os linfócitos T-CD8+ são ativados precocemente, antes mesmo da completa soroconversão, e exercem
+            importante atividade antiviral, contribuindo para a redução da carga viral.</li>
+          <li>Embora essa resposta não seja capaz de eliminar o HIV do organismo, exerce papel fundamental no controle
+            parcial da replicação viral e na dinâmica da progressão da infecção.</li>
+        </ul>
+      </curso-item>
+      <curso-item titulo="Resposta humoral">
+        <ul>
+          <li>Após a infecção, ocorre a produção de anticorpos específicos contra diferentes proteínas virais. A
+            resposta inicial pode incluir anticorpos da classe IgM, seguida pela predominância de anticorpos IgG.</li>
+          <li>Os anticorpos anti-HIV são direcionados contra diferentes proteínas virais, incluindo componentes do
+            envelope, como gp120 e gp41, e proteínas internas, como p24.</li>
+          <li>Ao longo da evolução da resposta humoral, ocorre maturação da afinidade dos anticorpos pelos respectivos
+            antígenos. Essa característica pode ser explorada por ensaios laboratoriais destinados a estimar a recência
+            da infecção.</li>
+        </ul>
+      </curso-item>
+    </curso-abas>
+
+    <p>Entre aproximadamente 2 e 4 semanas após a infecção, algumas pessoas apresentam <strong>síndrome retroviral
+        aguda</strong>, decorrente, em parte, da intensa replicação viral e da resposta imunológica desencadeada pelo
+      hospedeiro. O quadro pode incluir febre, exantema, linfadenopatia, faringite, mialgia, cefaleia e outros sintomas
+      inespecíficos. Entretanto, a infecção aguda também pode ser <strong>assintomática</strong>, o que dificulta seu
+      reconhecimento exclusivamente pela avaliação clínica.</p>
+    <p>A dinâmica desses eventos determina o aparecimento sequencial dos diferentes marcadores laboratoriais da infecção
+      e, consequentemente, influencia a capacidade dos diferentes métodos diagnósticos de detectar o HIV em cada fase da
+      infecção.</p>
+
+    <h3 class="subtitulo">Janela imunológica</h3>
+    <p>Um conceito fundamental para a compreensão do diagnóstico do HIV é o de <strong>janela imunológica</strong>, que
+      corresponde ao período entre a infecção pelo HIV e o momento em que a resposta de anticorpos se torna detectável
+      pelos testes que os pesquisam.</p>
+    <p>Durante esse período, a infecção já está estabelecida e a pessoa pode transmitir o HIV, mas os anticorpos ainda
+      podem estar ausentes ou presentes em níveis abaixo do limite de detecção dos testes sorológicos. Dessa forma, um
+      teste baseado exclusivamente na detecção de anticorpos pode apresentar resultado não reagente mesmo na presença da
+      infecção.</p>
+    <p>A duração da janela imunológica não é fixa e pode variar de acordo com a resposta individual e, principalmente,
+      com as características e a sensibilidade do método utilizado. Além disso, outros marcadores da infecção, como o
+      RNA viral e o antígeno p24, podem tornar-se detectáveis antes dos anticorpos.</p>
+    <p>Por isso, <strong>a ausência de anticorpos detectáveis não significa necessariamente ausência de infecção,
+        especialmente quando há suspeita de infecção viral aguda</strong>.</p>
+    <p>A figura a seguir apresenta, de forma esquemática, a evolução dos principais marcadores laboratoriais após a
+      infecção por HIV e os períodos em que diferentes tecnologias diagnósticas podem detectar esses marcadores.</p>
+    <p>Observe que os métodos não apresentam a mesma capacidade de detecção ao longo do tempo. Métodos moleculares podem
+      identificar a infecção em fases mais precoces, enquanto os testes baseados exclusivamente em anticorpos dependem
+      do desenvolvimento da resposta humoral.</p>
+    <p>A compreensão dessa dinâmica é particularmente importante diante da suspeita de infecção aguda por HIV, quando a
+      carga viral pode estar elevada e determinados marcadores ainda não são detectáveis pelos métodos sorológicos.</p>
+
+    <curso-figura larga titulo="Janela Diagnóstica do HIV - Evolução dos Marcadores"
+      src="img/a2-janela-diagnostica.webp"
+      alt="Gráfico do nível dos marcadores ao longo de 24 semanas após a infecção: o RNA viral sobe primeiro, seguido do antígeno p24, dos anticorpos IgM e dos anticorpos IgG, que permanecem elevados. Faixas coloridas mostram as janelas de detecção do teste molecular, do teste de 4ª geração, do teste de 3ª geração e do teste de 1ª/2ª geração, com os estágios de Fiebig 0 a VI na base."
+      fonte="Elaborado pelo autor (2026). Imagem gerada com auxílio de IA.">
+      <p class="figura__nota">Esquema ilustrativo da evolução dos marcadores laboratoriais após a infecção por HIV e dos
+        respectivos períodos de detectabilidade dos diferentes métodos diagnósticos, demonstrando a relação entre a
+        janela diagnóstica e a escolha do exame mais adequado em cada fase da infecção.</p>
+    </curso-figura>
+
+    <h3 class="subtitulo">Diagnóstico de infecção aguda por HIV durante a janela imunológica</h3>
+    <p>Durante a janela imunológica, a pessoa já adquiriu a infecção por HIV, mas os anticorpos anti-HIV podem ainda não
+      estar presentes em níveis detectáveis pelos testes sorológicos. Nesse período, a infecção pode permanecer
+      assintomática ou manifestar-se como síndrome retroviral aguda, caracterizada por sintomas inespecíficos, como
+      febre, exantema, linfadenopatia, faringite, mialgia, cefaleia e mal-estar. A ocorrência desses sintomas,
+      isoladamente, não permite estabelecer o diagnóstico, pois manifestações semelhantes são observadas em diversas
+      condições clínicas.</p>
+    <p>Por essa razão, a suspeita de infecção aguda deve considerar conjuntamente a apresentação clínica e a
+      possibilidade de exposição recente ao HIV. Na <curso-termo><strong>anamnese</strong><curso-definicao>A
+          <strong>anamnese</strong> é a etapa inicial da consulta, quando o profissional de saúde coleta, de forma
+          estruturada, informações sobre o paciente — como sintomas, histórico clínico, hábitos de vida e antecedentes
+          familiares — com o objetivo de orientar o diagnóstico e o tratamento.</curso-definicao></curso-termo>
+      é importante investigar exposições sexuais recentes, incluindo práticas sexuais, uso de preservativos, utilização
+      e adesão à PrEP e outras situações que possam ter representado exposição ao vírus. A ausência de sintomas,
+      entretanto, não exclui a infecção aguda.</p>
+    <p>Quando há suspeita de infecção recente, um resultado não reagente em um teste baseado na detecção de anticorpos
+      não é suficiente para excluir a infecção, especialmente quando o exame foi realizado durante a janela imunológica.
+      Nessa situação, a investigação deve considerar métodos capazes de detectar marcadores que surgem antes dos
+      anticorpos, como o antígeno p24 ou o RNA do HIV, de acordo com o momento da exposição, o método disponível e os
+      fluxogramas e recomendações vigentes do Ministério da Saúde.</p>
+    <p>Assim, a interpretação do resultado deve sempre considerar o tipo de teste realizado, o momento da possível
+      exposição e a fase da infecção. A suspeita clínica de infecção aguda deve ser acompanhada da escolha do método
+      diagnóstico mais adequado. A utilização de um método inadequado para o momento da infecção pode resultar em
+      resultado não reagente, mesmo diante de uma infecção estabelecida. Por exemplo, um teste de terceira geração,
+      baseado exclusivamente na detecção de anticorpos, pode permanecer não reagente durante a janela imunológica.</p>
+    <p>Nessa situação, testes de quarta geração, capazes de detectar simultaneamente antígeno p24 e anticorpos anti-HIV,
+      ou testes moleculares, que detectam diretamente o RNA viral, podem permitir a identificação da infecção em fases
+      mais precoces. O reconhecimento da infecção aguda também apresenta importantes implicações para o cuidado. O
+      diagnóstico e o início oportuno da TARV permitem reduzir rapidamente a viremia e contribuem para limitar o
+      estabelecimento do reservatório viral quando o tratamento é iniciado precocemente.</p>
+    <p>Além disso, a identificação precoce possibilita a adoção imediata de medidas para prevenir a transmissão e
+      assegurar o acompanhamento clínico adequado da pessoa recém-diagnosticada.</p>
+
+    <p class="frase-destaque">Como identificar em que momento da infecção uma pessoa se encontra e quais marcadores são
+      esperados em cada fase?</p>
+
+    <p>A classificação de Fiebig permite organizar essa evolução em estágios, com base na detecção sequencial dos
+      principais marcadores virológicos e sorológicos.</p>
+
+    <curso-nota>
+      <p>Nos primeiros dias após a aquisição do HIV ocorre a chamada fase de eclipse, período inicial em que o vírus já
+        iniciou o processo de infecção e disseminação local, mas ainda não há quantidade suficiente de RNA viral
+        circulante, antígeno p24 ou anticorpos para serem detectados pelos métodos laboratoriais disponíveis. Dessa
+        forma, tanto os testes moleculares quanto os testes de quarta geração podem apresentar resultados não reagentes.
+        Nesses casos, a avaliação clínica e epidemiológica é fundamental, e recomenda-se repetir a investigação após um
+        intervalo adequado, conforme o tempo decorrido desde a exposição.</p>
+    </curso-nota>
+
+    <p>De modo geral, a investigação de infecção viral aguda deve ser considerada em indivíduos com relato de exposição
+      desprotegida nos últimos 30 dias, especialmente na presença de sinais e sintomas compatíveis com síndrome
+      retroviral aguda.</p>
+
+    <h2>Classificação de Fiebig</h2>
+    <p>A Classificação de Fiebig é um sistema que descreve os estágios iniciais da infecção por HIV com base na
+      reatividade dos marcadores virais e imunológicos. Descrita por Eric W. Fiebig e colaboradores em 2003, define os
+      estágios da infecção aguda por HIV a partir da cinética sequencial de detecção de RNA viral, antígeno p24 e
+      resposta imunológica em estudo conduzido em bancos de sangue (Fiebig <i>et al.</i>, 2003).</p>
+    <p>Uma definição operacional popular de infecção viral aguda é a detecção de RNA do HIV ou antígeno p24 no sangue
+      antes que os anticorpos tenham se formado em quantidade detectável.</p>
+    <ul class="lista-setas">
+      <li><strong>Estágio 0 (Fase Eclipse):</strong><br>- Não há marcadores detectáveis no sangue.<br>- Duração média:
+        10 dias após a infecção.</li>
+      <li><strong>Estágio I:</strong><br>- RNA viral detectável, mas sem outros marcadores.<br>- Duração média: 7 dias.
+      </li>
+      <li><strong>Estágio II:</strong><br>- RNA viral e antígeno p24 detectáveis, mas sem anticorpos anti-HIV.<br>-
+        Duração média: 5 dias.</li>
+      <li><strong>Estágio III:</strong><br>- RNA viral, antígeno p24 e anticorpos (IgM e IgG) detectáveis.<br>-
+        <i>Western Blot</i> (WB)* ainda não apresenta bandas específicas do HIV.<br>- Duração média: 3 dias.
+      </li>
+      <li><strong>Estágio IV:</strong><br>- RNA viral, antígeno p24 e anticorpos detectáveis.<br>- WB (ou imunoblot
+        rápido) apresenta padrão indeterminado (bandas específicas de HIV-1, mas não suficientes para diagnóstico).<br>-
+        Duração média: 6 dias.</li>
+      <li><strong>Estágio V e VI:</strong><br>- WB (ou imunoblot rápido) apresenta padrão reagente, sem reatividade da
+        proteína p31 (estágio V) ou com banda p31 reagente (estágio VI).<br>- Estágio VI é subdividido em infecção
+        recente (120 a 180 dias) e crônica (&gt;180 dias).</li>
+    </ul>
+    <p class="nota-rodape">*A classificação de Fiebig foi originalmente desenvolvida em um contexto em que o WB era o
+      principal teste confirmatório, sendo utilizado para definir a progressão da resposta sorológica nos estágios
+      iniciais da infecção por HIV. No entanto, com a evolução das metodologias diagnósticas, o WB vem sendo
+      progressivamente substituído por testes mais modernos.</p>
+
+    <p>No quadro a seguir é possível correlacionar a dinâmica de marcadores diagnósticos após a aquisição da infecção
+      com a Classificação Fiebig em cada período.</p>
+
+    <curso-figura larga titulo="Classificação Fiebig: Marcadores da Infecção pelo HIV ao Longo do Tempo"
+      src="img/a2-classificacao-fiebig.webp"
+      alt="Quadro dos estágios de Fiebig (eclipse e I a VI) com os eventos clínicos e a detecção de RNA HIV, antígeno p24, anticorpos anti-HIV (EIA) e Western blot em cada estágio, seguido de um gráfico da dinâmica dos marcadores ao longo do tempo após a exposição e de pontos-chave."
+      fonte="Elaborado pelo autor (2026). Imagem gerada com auxílio de IA."></curso-figura>
+
+    <h3 class="subtitulo">Limitações da classificação de Fiebig</h3>
+    <p>A classificação proposta por Fiebig representou um importante avanço na compreensão da evolução inicial da
+      infecção por HIV, ao correlacionar o surgimento sequencial de marcadores virológicos e imunológicos com diferentes
+      estágios da infecção aguda. Entretanto, o modelo foi desenvolvido com base em tecnologias diagnósticas disponíveis
+      à época, como ensaios imunoenzimáticos de primeira e segunda geração e o WB, atualmente substituídos por testes de
+      maior sensibilidade e especificidade.</p>
+    <p>Com a incorporação dos testes de quarta geração, capazes de detectar simultaneamente o antígeno p24 e anticorpos
+      anti-HIV, além da utilização de imunoblots diferenciadores e testes moleculares, os estágios clássicos de Fiebig
+      deixaram de refletir fielmente a sequência observada na prática clínica. Dessa forma, sua aplicação tornou-se
+      limitada na rotina assistencial, permanecendo mais relevante em estudos de pesquisa sobre incidência, história
+      natural da infecção e classificação de indivíduos com infecção aguda ou recente.</p>
+    <p>No contexto brasileiro, essa limitação é ainda mais evidente, uma vez que uma parcela expressiva das PVHA
+      continua sendo diagnosticada em fases crônicas da infecção, frequentemente meses ou anos após a infecção pelo
+      vírus. Nesses casos, todos os marcadores diagnósticos já se encontram plenamente reagentes, tornando desnecessária
+      a classificação em estágios de Fiebig. Assim, independentemente da combinação de testes utilizada na etapa inicial
+      do diagnóstico, os indivíduos na fase crônica (&gt;180 dias) são prontamente identificados, sendo os testes
+      rápidos a principal ferramenta de triagem empregada no país.</p>
+
+    <h2>Importância do diagnóstico precoce</h2>
+    <p>O diagnóstico precoce de infecção por HIV não é apenas uma questão clínica individual, mas um dos principais
+      pilares da resposta à epidemia. A identificação oportuna da infecção permite o início precoce da TARV,
+      contribuindo para a redução da morbimortalidade e da transmissão do vírus.</p>
+    <p>Do ponto de vista da Saúde Pública, a ampliação do acesso à testagem constitui uma estratégia fundamental para
+      aumentar a proporção de pessoas diagnosticadas e reduzir o diagnóstico tardio. No Brasil, uma parcela
+      significativa das pessoas com infecção por HIV ainda é diagnosticada tardiamente, quando já apresenta
+      comprometimento imunológico, evidenciado por contagens de LT-CD4+ inferiores a 350 células/mm³ no momento do
+      diagnóstico.</p>
+    <p>O diagnóstico precoce também apresenta importantes benefícios no controle da transmissão do HIV. Ao possibilitar
+      o início oportuno da TARV, contribui para a redução da carga viral e, consequentemente, da transmissibilidade do
+      vírus. Além disso, permite acompanhamento clínico adequado e adoção de medidas de prevenção e cuidado.</p>
+
+    <div class="quadro-tracejado">
+      <p class="quadro-tracejado__titulo">O diagnóstico precoce de infecção por HIV é essencial para:</p>
+      <ul>
+        <li>Iniciar a TARV o mais rapidamente possível.</li>
+        <li>Reduzir a morbimortalidade associada ao HIV.</li>
+        <li>Reduzir a transmissão do vírus.</li>
+        <li>Ampliar as oportunidades de prevenção e cuidado.</li>
+        <li>Melhorar a qualidade de vida das PVHA.</li>
+      </ul>
+    </div>
+
+    <h2>Tipos de testes para o diagnóstico</h2>
+    <p>Os imunoensaios baseiam-se na formação de complexos antígeno-anticorpo (Ag-Ac). Nesses testes, antígenos virais
+      ou anticorpos específicos são previamente fixados em uma fase sólida e atuam capturando os marcadores presentes na
+      amostra do paciente.</p>
+    <p>Em seguida, um segundo antígeno ou anticorpo marcado com um conjugado enzimático ou quimioluminescente liga-se ao
+      complexo formado, gerando um sinal detectável pelo equipamento. Nos testes de terceira geração, o alvo é a
+      detecção de anticorpos anti-HIV; nos de quarta geração, ocorre a detecção simultânea de anticorpos anti-HIV e do
+      antígeno p24, permitindo o diagnóstico em fases mais precoces da infecção.</p>
+    <p>As vantagens dessa metodologia incluem alta sensibilidade e especificidade, com detecção dos anticorpos em 20 a
+      30 dias da exposição (3ª geração), podendo ser mais precoce com os testes de 4ª geração (detecção do antígeno p24
+      com janela aproximada de 15 dias).</p>
+    <p>Um teste de imunoensaio não reagente em geral é suficiente para afastar o diagnóstico, desde que sejam
+      consideradas as questões relativas à janela imunológica discutidas anteriormente, de modo que os imunoensaios
+      podem ser não reagentes na fase inicial da infecção.</p>
+    <p>Desde os primeiros testes diagnósticos, já temos quatro gerações de ensaios disponibilizados para uso, sendo que
+      atualmente utilizamos testes de terceira ou quarta geração predominantemente. Entre os principais imunoensaios
+      laboratoriais utilizados no diagnóstico de infecção por HIV destacam-se o ELISA (<i>Enzyme-Linked Immunosorbent
+        Assay</i>), o ensaio de quimioluminescência (CLIA) e eletroquimioluminescência (ECLIA).</p>
+    <curso-acordeao>
+      <curso-item titulo="Ensaios de primeira geração">
+        <p>Os ensaios de primeira geração utilizavam lisado viral e detectavam apenas anticorpos IgG, apresentando baixa
+          especificidade e janela longa (35-45 dias), estando atualmente obsoletos.</p>
+      </curso-item>
+      <curso-item titulo="Ensaios de segunda geração">
+        <p>Os ensaios de segunda geração passaram a usar antígenos recombinantes ou peptídeos sintéticos, aumentando a
+          sensibilidade e especificidade, com janela de 25-35 dias.</p>
+      </curso-item>
+      <curso-item titulo="Ensaios de terceira geração">
+        <p>Os ensaios de terceira geração introduziram o formato “sanduíche”, permitindo a detecção simultânea de
+          anticorpos IgM e IgG, o que reduziu a janela diagnóstica para cerca de 20-30 dias.</p>
+      </curso-item>
+      <curso-item titulo="Ensaios de quarta geração">
+        <p>Os ensaios de quarta geração detectam simultaneamente anticorpos anti-HIV e o antígeno p24, possibilitando
+          diagnóstico mais precoce, com janela aproximada de 15 dias.</p>
+      </curso-item>
+    </curso-acordeao>
+
+    <p>Além dos imunoensaios laboratoriais, também estão disponíveis os imunoensaios imunocromatográficos, conhecidos
+      como testes rápidos.</p>
+    <p>Os testes rápidos são imunoensaios simplificados, de fácil execução e interpretação, desenvolvidos para serem
+      realizados preferencialmente no local de atendimento (<i>point-of-care</i>), permitindo que o resultado seja
+      disponibilizado na mesma consulta e favorecendo o diagnóstico e o encaminhamento imediato da pessoa testada.
+      Embora essa seja sua principal estratégia de utilização, conforme previsto no <i>Manual Técnico para o Diagnóstico
+        da Infecção pelo HIV</i> do Ministério da Saúde, os testes rápidos também podem ser realizados em outras
+      situações, mesmo na ausência do indivíduo no momento da execução (testagem não presencial), desde que sejam
+      seguidos os fluxos e critérios estabelecidos para essa modalidade de testagem.</p>
+    <p>Os testes rápidos podem utilizar diferentes tipos de amostras biológicas. Embora sejam mais frequentemente
+      realizados com sangue capilar, obtido por punção digital, ou fluido oral, alguns kits também permitem o uso de
+      sangue total coletado por punção venosa, soro ou plasma, conforme as especificações do fabricante. Essa
+      versatilidade amplia o acesso ao diagnóstico em diferentes contextos de testagem.</p>
+    <p>Quando um teste rápido inicial (TR1) tem resultado reagente, é mandatória a realização de um segundo teste rápido
+      complementar (TR2), que deve utilizar metodologia diferente (identificação de antígenos diferentes, por exemplo).
+    </p>
+    <p>Dois testes rápidos reagentes (TR1 e TR2), com metodologias diferentes, realizados sequencialmente, permitem
+      concluir o diagnóstico de infecção por HIV. O resultado deve ser interpretado no contexto clínico e epidemiológico
+      do paciente. Na sequência, antes do início da TARV, devem ser coletadas novas amostras biológicas para a
+      realização da quantificação da carga viral do HIV e contagem de linfócitos T-CD4+. A realização do teste de
+      quantificação da carga viral do HIV-1 confirma infecção por HIV, enquanto o teste de contagem de linfócitos T-CD4+
+      auxilia na avaliação da resposta imunológica do indivíduo. A solicitação desses exames complementares pode ser
+      feita pelo médico, pelo enfermeiro ou por outros profissionais de saúde que possuam essa atribuição,
+      possibilitando maior agilidade ao atendimento clínico. Na figura a seguir detalhamos o fluxograma de diagnóstico
+      de HIV com dois testes rápidos.</p>
+
+    <curso-nota>
+      <p>A amostra com resultados discordantes entre TR1 e TR2 não terá seu resultado definido. Em caso de primeira
+        discordância, deve-se repetir o fluxograma com os mesmos conjuntos diagnósticos utilizados anteriormente e na
+        mesma ordem. Em caso de segunda discordância, uma amostra deverá ser coletada por punção venosa e encaminhada
+        para ser testada com um dos fluxogramas definidos para utilização em laboratório.</p>
+    </curso-nota>
+
+    <curso-figura larga titulo="Fluxograma do diagnóstico realizado com dois testes rápidos"
+      src="img/a2-fluxograma-dois-tr.webp"
+      alt="Fluxograma: 1. coletar amostra de sangue (punção digital ou venosa); 2. realizar TR1. TR1 não reagente: HIV não reagente, orientar e, se necessário, repetir após 30 dias. TR1 reagente: 3. realizar TR2. TR2 reagente: HIV reagente, dois testes rápidos reagentes confirmam o diagnóstico; solicitar imediatamente carga viral e contagem de LT-CD4+, coletadas antes do início da terapia antirretroviral. TR2 não reagente: resultados discordantes, repetir TR1 e TR2 com os mesmos conjuntos diagnósticos. Se a discordância persistir, encaminhar amostra para investigação laboratorial; se não persistir, conforme os novos resultados, HIV não reagente ou HIV reagente."
+      fonte="Elaborada pelo autor (2026). Imagem gerada com auxílio de IA."></curso-figura>
+
+    <div class="quadro-tracejado">
+      <p class="quadro-tracejado__titulo">Pontos de Atenção</p>
+      <ul class="lista-setas">
+        <li>Testagem preferencialmente presencial: realizar o teste na presença do indivíduo, reduzindo o risco de troca
+          de amostras e permitindo aconselhamento e encaminhamento imediatos.</li>
+        <li>Esse fluxograma NÃO deve ser utilizado para:<br>- Investigação da infecção aguda por HIV.<br>- Crianças com
+          idades &lt; 18 meses.<br>- Confirmação de infecção por HIV-2.</li>
+        <li>Resultados discordantes (TR1 reagente e TR2 não reagente) não permitem definir o diagnóstico: repita os
+          testes. Persistindo a discordância, encaminhe a amostra para investigação laboratorial.</li>
+        <li>Dois testes rápidos reagentes confirmam a infecção pelo HIV: solicite imediatamente carga viral e contagem
+          de CD4+. A carga viral e o CD4 devem ser coletados preferencialmente antes do início da terapia
+          antirretroviral.</li>
+        <li>Suspeita de infecção aguda? Não utilize esse fluxograma. Siga as orientações do fluxo específico para
+          infecção aguda (testes de 4ª geração e/ou testes moleculares).</li>
+      </ul>
+      <p class="quadro-tracejado__titulo">Lembre-se</p>
+      <ul class="lista-setas">
+        <li>Utilize testes rápidos de fabricantes diferentes (TR1 e TR2).</li>
+        <li>Sempre que possível, o TR1 deve ser mais sensível e o TR2 mais específico.</li>
+        <li>Leia atentamente as instruções de uso do teste antes de selecionar o tipo de amostra.</li>
+      </ul>
+    </div>
+
+    <p>É importante ressaltar que um resultado não reagente no TR1 não exclui infecção por HIV quando há suspeita de
+      infecção viral aguda (IVA). Diante de uma história de exposição recente, especialmente na presença de sinais e
+      sintomas compatíveis com síndrome retroviral aguda, deve-se correlacionar o resultado com o tempo transcorrido
+      desde a exposição e o risco epidemiológico.</p>
+    <p>Nessa situação, recomenda-se repetir a testagem em uma nova amostra, preferencialmente com testes rápidos após o
+      período de janela imunológica (idealmente após 30 dias) ou realizar um fluxograma laboratorial. Sempre que houver
+      forte suspeita clínica de IVA, deve-se considerar a investigação específica dessa condição por meio de testes de
+      quarta geração e/ou testes moleculares, conforme o algoritmo de diagnóstico da infecção aguda.</p>
+    <p>Os testes rápidos são extremamente úteis no diagnóstico de infecção por HIV já estabelecida, constituindo
+      abordagem prioritária para garantir acesso e otimizar o tempo de retorno ao usuário. Utilizando essa abordagem, o
+      diagnóstico é concluído com dois resultados reagentes em testes rápidos (TR1 e TR2) contendo antígenos diferentes
+      e usados sequencialmente, seguindo-se da realização do teste molecular (carga viral) e contagem de LT-CD4+ para
+      fins de complementação diagnóstica e monitoramento inicial.</p>
+    <p>Temos também os autotestes para HIV, que são testes rápidos desenvolvidos para serem realizados pelo próprio
+      indivíduo, geralmente utilizando amostra de fluido oral ou sangue obtido por punção digital. Essa modalidade
+      amplia o acesso ao diagnóstico ao proporcionar maior privacidade, autonomia e conveniência, sendo uma importante
+      estratégia para alcançar pessoas que, por diferentes motivos, não procuram os serviços de saúde.</p>
+    <p>Entretanto, o autoteste não integra os fluxogramas diagnósticos preconizados pelo Ministério da Saúde. Assim, um
+      resultado reagente no autoteste não confirma o diagnóstico de infecção por HIV. Nessa situação, o indivíduo deve
+      ser orientado a procurar um serviço de saúde para realizar a investigação diagnóstica conforme os fluxogramas
+      oficiais, utilizando testes rápidos sequenciais (TR1 e TR2) ou testes laboratoriais, de acordo com a
+      disponibilidade e a organização do serviço.</p>
+    <p>Além dos testes destinados exclusivamente ao diagnóstico de HIV, também existem testes rápidos combinados,
+      capazes de detectar simultaneamente marcadores para diferentes infecções, como HIV e sífilis, utilizando uma única
+      amostra. Essa estratégia otimiza o rastreamento de IST, reduz o número de coletas e amplia o acesso ao diagnóstico
+      integrado, sendo especialmente útil na atenção primária, em maternidades e em ações de testagem extramuros.</p>
+    <p>Independentemente da modalidade de testagem empregada, é fundamental que todo indivíduo receba orientações antes
+      e após a realização do exame, compreenda o significado do resultado obtido e seja adequadamente vinculado à rede
+      de atenção à saúde.</p>
+    <p>Embora os testes rápidos desempenhem papel central na ampliação do acesso ao diagnóstico, existem situações
+      clínicas em que eles apresentam limitações e outros métodos devem ser utilizados. Os testes moleculares, por
+      exemplo, são importantes para a investigação da IVA, período em que a produção de anticorpos ainda pode ser
+      insuficiente para detecção pelos testes imunológicos. Da mesma forma, constituem o método de escolha para o
+      diagnóstico de infecção por HIV em crianças com exposição perinatal menores de 18 meses, uma vez que os anticorpos
+      maternos transferidos passivamente pela placenta podem persistir nesse período, impossibilitando que os testes
+      imunológicos diferenciem a infecção da presença residual de anticorpos maternos.</p>
+
+    <h2>Testes complementares</h2>
+    <p>Após imunoensaio laboratorial reagente, testes como imunoblot, WB e testes moleculares (detecção e quantificação
+      da carga viral do HIV) são utilizados para complementação diagnóstica. No caso da carga viral, também podem
+      auxiliar no monitoramento da resposta terapêutica em pessoas com diagnóstico de infecção por HIV.</p>
+    <p>Os imunoblots são imunoensaios confirmatórios que detectam anticorpos dirigidos contra proteínas específicas do
+      HIV. Sua metodologia baseia-se na imobilização de antígenos virais em uma membrana, permitindo a identificação do
+      padrão de reatividade do soro do indivíduo frente a diferentes proteínas do vírus, como gp160, gp120, gp41, p24 e
+      p31. Essa abordagem confere elevada especificidade e auxilia na elucidação da investigação diagnóstica. Além da
+      confirmação da infecção, os imunoblots mais modernos permitem diferenciar anticorpos contra HIV-1 e HIV-2,
+      desempenhando papel importante na investigação de casos suspeitos de infecção por HIV-2.</p>
+    <p>Os testes moleculares detectam diretamente o material genético do HIV por meio de técnicas de amplificação de
+      ácidos nucleicos, permitindo o diagnóstico antes mesmo da soroconversão. O teste molecular mais utilizado na
+      prática clínica é a quantificação da carga viral (HIV-1 RNA quantitativo), que determina a quantidade de RNA viral
+      circulante no plasma.</p>
+    <p>A carga viral do HIV é utilizada nas seguintes situações:</p>
+    <ul class="lista-setas">
+      <li>Após obtenção de resultado reagente no imunoensaio laboratorial, para conclusão diagnóstica (fluxogramas 3 e 4
+        do <i>Manual Técnico para Diagnóstico da Infecção pelo HIV</i>).</li>
+      <li>Após obtenção de resultados discordantes entre o imunoensaio laboratorial e o WB ou imunoblot (fluxogramas 5 e
+        6 do <i>Manual Técnico para Diagnóstico da Infecção pelo HIV</i>).</li>
+      <li>Investigação de infecção viral aguda, período em que os testes imunológicos podem permanecer não reagentes.
+      </li>
+      <li>Investigação diagnóstica de recém-nascido exposto ao HIV, conforme periodicidade e fluxograma estabelecidos no
+        PCDT para manejo de infecção por HIV em crianças e adolescentes.</li>
+    </ul>
+    <p>Além de auxiliar na confirmação diagnóstica nas situações supracitadas, constitui o principal exame para o
+      monitoramento da resposta à terapia antirretroviral, permitindo avaliar a supressão da replicação viral, detectar
+      falha virológica e acompanhar a efetividade e adesão ao tratamento ao longo do seguimento clínico.</p>
+    <p>Outro exame molecular de grande relevância é a genotipagem do HIV, que identifica mutações associadas à
+      resistência aos antirretrovirais. A genotipagem pode ser solicitada em indivíduos com falha virológica para
+      orientar a escolha de um novo esquema terapêutico ou, antes do início do tratamento, em grupos específicos para os
+      quais a pesquisa de resistência transmitida é recomendada, como gestantes, crianças e adolescentes, pessoas com
+      coinfecção tuberculose-HIV, indivíduos com parcerias sexuais previamente expostas a múltiplos esquemas
+      antirretrovirais e pessoas que adquirem HIV durante o uso da PrEP.</p>
+    <p>Por sua vez, o DNA pró-viral detecta o genoma do HIV integrado ao DNA das células do hospedeiro, diferindo da
+      carga viral plasmática, que pesquisa apenas o RNA viral circulante. Esse teste possui aplicações específicas,
+      destacando-se o diagnóstico da infecção em crianças com idade inferior ou igual a 18 meses expostas ao HIV por
+      transmissão vertical.</p>
+    <p>Nessa faixa etária, os testes imunológicos não são adequados porque os anticorpos maternos IgG atravessam a
+      placenta e podem persistir por muitos meses após o nascimento, impedindo a diferenciação entre anticorpos maternos
+      e infecção da criança. Assim, o DNA pró-viral deverá ser realizado após uma carga viral detectável (qualquer
+      valor) ou para esclarecer casos em que a segunda carga viral é muito baixa (inferior a 100 cópias/mL).
+      Adicionalmente, esse exame também pode ser realizado em pesquisas voltadas à caracterização e ao monitoramento dos
+      reservatórios virais.</p>
+
+    <curso-nota>
+      <p>É importante ressaltar que toda busca por um serviço de saúde deve ser considerada uma oportunidade para a
+        oferta de testagem para HIV entre os indivíduos mais vulneráveis. A investigação de infecção recente deve ser
+        proposta diante de quadro clínico sugestivo ou histórico de exposição recente.</p>
+    </curso-nota>
+
+    <h3 class="subtitulo">Utilização e interpretação dos testes moleculares</h3>
+    <p>No diagnóstico de HIV, os testes moleculares (TM) podem esclarecer dúvidas diagnósticas, conforme os fluxogramas
+      apresentados, e são especialmente importantes para o diagnóstico da IVA.</p>
+    <p>Em caso de dúvidas em relação à interpretação dos resultados dos TM na suspeita de IVA, recomenda-se o uso
+      auxiliar de <a
+        href="https://www.gov.br/aids/pt-br/central-de-conteudo/publicacoes/2018/manual_tecnico_hiv_27_11_2018_web.pdf/@@display-file/file"
+        target="_blank" rel="noopener"><strong>fluxogramas disponibilizados pelo Ministério da Saúde</strong></a> e
+      diálogo com serviços
+      de referência para definição diagnóstica.</p>
+    <p>Clique nos cards e veja a interpretação dos resultados do teste molecular (TM) na suspeita de infecção viral
+      aguda por HIV (IVA).</p>
+
+    <curso-cartoes class="cartoes-tres">
+      <curso-item>
+        <curso-titulo>Resultado ≥ 5.000 cópias/mL<br><br>Presuntivo de infecção por HIV</curso-titulo>
+        <ul>
+          <li>Sugestivo de infecção aguda por HIV.</li>
+          <li>A soroconversão deverá ser confirmada em nova amostra, a ser obtida 30 dias após a data da coleta inicial,
+            conforme orientação do Ministério da Saúde.</li>
+        </ul>
+        <p>Ação: coletar NOVA AMOSTRA para confirmação da soroconversão.</p>
+      </curso-item>
+      <curso-item>
+        <curso-titulo>Resultado ≤ 5.000 cópias/mL<br><br>Amostra indeterminada para HIV</curso-titulo>
+        <ul>
+          <li>Persistindo a suspeita de infecção aguda por HIV, uma nova amostra deverá ser coletada 7 dias após a data
+            da coleta dessa amostra e submetida a um teste molecular.</li>
+          <li>Decisão: persiste suspeita de IVA?<br>- NÃO: seguir protocolo de rotina.<br>- SIM: coletar NOVA AMOSTRA.
+          </li>
+        </ul>
+      </curso-item>
+      <curso-item>
+        <curso-titulo>Resultado abaixo do limite de detecção<br><br>Amostra com carga viral do HIV-1 não
+          detectável</curso-titulo>
+        <ul>
+          <li>Persistindo a suspeita de infecção aguda por HIV, uma nova amostra deverá ser coletada 7 dias após a data
+            da coleta dessa amostra e submetida a um teste molecular.</li>
+        </ul>
+      </curso-item>
+    </curso-cartoes>
+
+    <p>Além da investigação da IVA, os testes moleculares desempenham importante papel como exames complementares nos
+      <a href="https://www.gov.br/aids/pt-br/central-de-conteudo/publicacoes/2018/manual_tecnico_hiv_27_11_2018_web.pdf"
+        target="_blank" rel="noopener"><strong>fluxogramas laboratoriais para o diagnóstico da infecção por HIV
+          orientados pelo Ministério da Saúde</strong></a>.
+    </p>
+  </curso-pagina>
+
+  <script src="../assets/js/curso.js"></script>
+</body>
+
+</html>

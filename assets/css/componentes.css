@@ -58,12 +58,12 @@
   padding-left: 1.25rem;
 }
 
-.lista-setas>li {
+.lista-setas > li {
   position: relative;
   padding-left: 2rem;
 }
 
-.lista-setas>li::before {
+.lista-setas > li::before {
   content: "\F138";
   /* bi-arrow-right */
   position: absolute;
@@ -136,7 +136,7 @@
 }
 
 /* A linha "Fonte" sobe para ficar na mesma altura da lupa */
-.figura__ampliar+.figura__fonte {
+.figura__ampliar + .figura__fonte {
   margin-top: -1.5rem !important;
 }
 
@@ -288,7 +288,7 @@
   margin: 2rem auto 2.5rem;
 }
 
-.acordeao__item+.acordeao__item {
+.acordeao__item + .acordeao__item {
   margin-top: 0.5rem;
 }
 
@@ -527,7 +527,7 @@
   padding: 1.5rem 1.25rem;
 }
 
-.caixa .lista-setas>li::before {
+.caixa .lista-setas > li::before {
   color: var(--cor-azul);
 }
 
@@ -622,7 +622,7 @@
 }
 
 /* Subcabeçalho (segunda linha do cabeçalho) */
-.tabela thead tr+tr th,
+.tabela thead tr + tr th,
 .tabela th.tabela__sub {
   background: var(--cor-verde-escuro);
 }
@@ -633,7 +633,7 @@
   vertical-align: top;
 }
 
-.tabela td+td {
+.tabela td + td {
   border-left: 1px solid var(--cor-borda);
 }
 
@@ -667,7 +667,7 @@
   flex-direction: column;
 }
 
-.colunas__coluna+.colunas__coluna .colunas__corpo {
+.colunas__coluna + .colunas__coluna .colunas__corpo {
   border-left: 1px solid var(--cor-borda);
 }
 
@@ -727,7 +727,7 @@
   padding-left: 1.25rem;
 }
 
-.termo__definicao .popover-body> :last-child {
+.termo__definicao .popover-body > :last-child {
   margin-bottom: 0;
 }
 
@@ -778,7 +778,7 @@
 }
 
 /* Seta entre as etapas */
-.etapas__item+.etapas__item::before {
+.etapas__item + .etapas__item::before {
   content: "\F138";
   /* bi-arrow-right */
   position: absolute;
@@ -806,7 +806,7 @@
     min-height: 0;
   }
 
-  .etapas__item+.etapas__item::before {
+  .etapas__item + .etapas__item::before {
     top: -1.75rem;
     left: 50%;
     transform: translateX(-50%) rotate(90deg);
@@ -966,7 +966,7 @@ curso-audiodescricao {
   color: var(--cor-branco);
 }
 
-.saiba-mais--fixo>.bi {
+.saiba-mais--fixo > .bi {
   grid-row: span 2;
   font-size: 1.5rem;
   line-height: 1;
@@ -977,7 +977,7 @@ curso-audiodescricao {
   font-weight: 700;
 }
 
-.saiba-mais__texto> :last-child {
+.saiba-mais__texto > :last-child {
   margin-bottom: 0;
 }
 
@@ -1002,7 +1002,7 @@ curso-audiodescricao {
   height: auto;
 }
 
-.midia> :last-child> :last-child {
+.midia > :last-child > :last-child {
   margin-bottom: 0;
 }
 
@@ -1145,7 +1145,7 @@ curso-audiodescricao {
   list-style: none;
 }
 
-.grade-icones>li {
+.grade-icones > li {
   padding: 1.75rem 1.25rem 1.5rem;
   border: 1px solid var(--cor-borda);
   border-radius: 0.375rem;
@@ -1163,12 +1163,12 @@ curso-audiodescricao {
   margin: 0 auto 1.25rem;
 }
 
-.grade-icones>li> :last-child {
+.grade-icones > li > :last-child {
   margin-bottom: 0;
 }
 
 /* Variante sem caixa, alinhada à esquerda (ex.: resultados do teste rápido) */
-.grade-icones--simples>li {
+.grade-icones--simples > li {
   padding: 0;
   border: 0;
   box-shadow: none;
@@ -1205,7 +1205,7 @@ curso-audiodescricao {
   color: var(--cor-verde-escuro);
 }
 
-.fluxo-passos>li+li::before {
+.fluxo-passos > li + li::before {
   content: "\F128";
   /* bi-arrow-down */
   display: block;
@@ -1266,7 +1266,7 @@ curso-audiodescricao {
   color: var(--cor-rosa);
 }
 
-.passo__titulo+p {
+.passo__titulo + p {
   margin: 0.25rem 0 0 !important;
 }
 
@@ -1275,4 +1275,117 @@ curso-audiodescricao {
     flex-direction: column;
     text-align: center;
   }
+}
+
+/* =====================================================================
+   MÓDULOS 1 E 5 — blocos novos (reutilizáveis em qualquer aula)
+   ===================================================================== */
+
+/* ---- Destaque verde-água (check lists, exemplos) -------------------- */
+.destaque--verde .destaque__titulo {
+  background: var(--cor-verde-escuro);
+}
+
+.destaque--verde .destaque__corpo {
+  border-color: var(--cor-verde-escuro);
+}
+
+/* ---- Quadro tracejado (pontos de atenção, exemplos, listas-resumo) --
+   <div class="quadro-tracejado"> … </div>                                */
+.quadro-tracejado {
+  width: min(100%, 36rem);
+  margin: 2.5rem auto;
+  padding: 1.25rem 1.5rem;
+  border: 2px dashed var(--cor-azul);
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.quadro-tracejado > :last-child {
+  margin-bottom: 0;
+}
+
+.quadro-tracejado__titulo {
+  margin: 0 0 0.75rem !important;
+  font-weight: 700;
+  color: var(--cor-azul);
+}
+
+* + .quadro-tracejado__titulo {
+  margin-top: 1.25rem !important;
+}
+
+/* ---- Lista numerada em linha do tempo (ciclo replicativo) -----------
+   <ol class="lista-numerada"> <li><strong>Ligação…:</strong> …</li> </ol> */
+.lista-numerada {
+  width: min(100%, 32rem);
+  margin: 2rem auto;
+  padding: 0;
+  list-style: none;
+  counter-reset: passo;
+}
+
+.lista-numerada > li {
+  position: relative;
+  padding: 0 0 1.25rem 2.75rem;
+  counter-increment: passo;
+}
+
+.lista-numerada > li::before {
+  content: counter(passo);
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: var(--cor-verde-escuro);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--cor-branco);
+}
+
+/* traço ligando os números */
+.lista-numerada > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 1.75rem;
+  bottom: 0;
+  left: calc(0.875rem - 1px);
+  width: 2px;
+  background: var(--cor-verde-escuro);
+}
+
+/* ---- Botão de download (ex.: modelo de POP) ------------------------- */
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 1.5rem 0;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.375rem;
+  background: var(--cor-verde-escuro);
+  font-weight: 700;
+  color: var(--cor-branco);
+}
+
+.btn-download:hover,
+.btn-download:focus-visible {
+  background: var(--cor-azul);
+  color: var(--cor-branco);
+}
+
+.btn-download .bi {
+  font-size: 1.25rem;
+}
+
+/* Três cartões lado a lado (empilham sozinhos no celular) */
+curso-cartoes.cartoes-tres .cartoes {
+  max-width: 48rem;
+}
+
+curso-cartoes.cartoes-tres .cartao {
+  min-height: 20rem;
 }

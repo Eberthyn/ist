@@ -67,50 +67,35 @@
 
     <p>Além da sala de coleta, para a realização dos testes rápidos é necessário:</p>
 
-    <div class="hub">
-      <a class="hub__item" href="#tr-cronometro">Cronômetro ou outro dispositivo de controle de tempo <i
-          class="bi bi-hand-index-thumb-fill" aria-hidden="true"></i></a>
-      <a class="hub__item" href="#tr-privacidade">Privacidade <i class="bi bi-hand-index-thumb-fill"
-          aria-hidden="true"></i></a>
-      <a class="hub__item" href="#tr-registro">Registro dos resultados <i class="bi bi-hand-index-thumb-fill"
-          aria-hidden="true"></i></a>
-      <a class="hub__item" href="#tr-identificacao">Identificação do usuário e a rastreabilidade <i
-          class="bi bi-hand-index-thumb-fill" aria-hidden="true"></i></a>
-      <p class="hub__centro">Realização de testes rápidos</p>
-      <a class="hub__item" href="#tr-descarte">Descarte para resíduos <i class="bi bi-hand-index-thumb-fill"
-          aria-hidden="true"></i></a>
-      <span class="hub__vazio" aria-hidden="true"></span>
-      <a class="hub__item" href="#tr-pops">Procedimentos Operacionais Padronizados (POPs) <i
-          class="bi bi-hand-index-thumb-fill" aria-hidden="true"></i></a>
-      <a class="hub__item" href="#tr-armazenamento">Local de armazenamento <i class="bi bi-hand-index-thumb-fill"
-          aria-hidden="true"></i></a>
-    </div>
-
-    <curso-modal id="tr-cronometro" titulo="Cronômetro ou outro dispositivo de controle de tempo">
-      <p>Disponibilidade de cronômetro ou outro dispositivo de controle de tempo para assegurar a correta execução das
-        etapas e a leitura dos resultados dentro do período especificado pelo fabricante.</p>
-    </curso-modal>
-    <curso-modal id="tr-privacidade" titulo="Privacidade">
-      <p>Privacidade durante a realização do teste e confidencialidade das informações e dos resultados obtidos.</p>
-    </curso-modal>
-    <curso-modal id="tr-registro" titulo="Registro dos resultados">
-      <p>Registro adequado dos resultados, conforme os procedimentos estabelecidos pelo serviço.</p>
-    </curso-modal>
-    <curso-modal id="tr-identificacao" titulo="Identificação do usuário e a rastreabilidade">
-      <p>Procedimentos que garantam a correta identificação do usuário e a rastreabilidade dos testes realizados.</p>
-    </curso-modal>
-    <curso-modal id="tr-descarte" titulo="Descarte para resíduos">
-      <p>Descarte adequado dos resíduos gerados durante o procedimento, incluindo materiais perfurocortantes e resíduos
-        biológicos, quando aplicável.</p>
-    </curso-modal>
-    <curso-modal id="tr-pops" titulo="Procedimentos Operacionais Padronizados (POPs)">
-      <p>Disponibilidade dos documentos técnicos necessários para execução dos testes, incluindo instruções de uso
-        atualizadas dos fabricantes e procedimentos operacionais padronizados (POPs).</p>
-    </curso-modal>
-    <curso-modal id="tr-armazenamento" titulo="Local de armazenamento">
-      <p>O local de armazenamento dos kits diagnósticos e insumos deve respeitar as condições de conservação e
-        temperatura recomendadas pelo fabricante.</p>
-    </curso-modal>
+    <curso-pontos modal src="img/a1-testes-rapidos.webp"
+      alt="Diagrama com o círculo central “Realização de testes rápidos” ligado a sete itens: cronômetro ou outro dispositivo de controle de tempo; privacidade; registro dos resultados; identificação do usuário e a rastreabilidade; descarte para resíduos; procedimentos operacionais padronizados (POPs); e local de armazenamento">
+      <curso-item x="1" y="11.6" largura="28" altura="31.5"
+        titulo="Cronômetro ou outro dispositivo de controle de tempo">
+        <p>Disponibilidade de cronômetro ou outro dispositivo de controle de tempo para assegurar a correta execução das
+          etapas e a leitura dos resultados dentro do período especificado pelo fabricante.</p>
+      </curso-item>
+      <curso-item x="34.8" y="1" largura="27.9" altura="17.1" titulo="Privacidade">
+        <p>Privacidade durante a realização do teste e confidencialidade das informações e dos resultados obtidos.</p>
+      </curso-item>
+      <curso-item x="67.7" y="11.6" largura="28" altura="20.7" titulo="Registro dos resultados">
+        <p>Registro adequado dos resultados, conforme os procedimentos estabelecidos pelo serviço.</p>
+      </curso-item>
+      <curso-item x="2" y="53.4" largura="27.9" altura="26" titulo="Identificação do usuário e a rastreabilidade">
+        <p>Procedimentos que garantam a correta identificação do usuário e a rastreabilidade dos testes realizados.</p>
+      </curso-item>
+      <curso-item x="72.3" y="37.2" largura="26.6" altura="20.7" titulo="Descarte para resíduos">
+        <p>Descarte adequado dos resíduos gerados durante o procedimento, incluindo materiais perfurocortantes e
+          resíduos biológicos, quando aplicável.</p>
+      </curso-item>
+      <curso-item x="34.8" y="68.2" largura="28" altura="30.6" titulo="Procedimentos Operacionais Padronizados (POPs)">
+        <p>Disponibilidade dos documentos técnicos necessários para execução dos testes, incluindo instruções de uso
+          atualizadas dos fabricantes e procedimentos operacionais padronizados (POPs).</p>
+      </curso-item>
+      <curso-item x="67.5" y="63.5" largura="27.9" altura="20.7" titulo="Local de armazenamento">
+        <p>O local de armazenamento dos kits diagnósticos e insumos deve respeitar as condições de conservação e
+          temperatura recomendadas pelo fabricante.</p>
+      </curso-item>
+    </curso-pontos>
 
     <p>É muito importante manter as condições ambientais adequadas para a realização dessas atividades, garantindo
       conforto ao usuário e ao profissional, além da qualidade das amostras e dos testes.</p>
@@ -230,9 +215,12 @@
       segura, uma amostra de melhor qualidade e um resultado mais confiável.</p>
 
     <curso-destaque titulo="Exemplo de orientação" icone="" cor="verde">
-      <p>“Vou realizar a coleta de sangue para o seu exame. É um procedimento rápido. Vou higienizar o local, fazer a
-        punção e coletar a amostra. Você pode sentir um pequeno desconforto. Caso sinta tontura ou qualquer mal-estar,
-        me avise imediatamente.”</p>
+      <div class="midia">
+        <img class="midia__imagem" src="img/a1-icone-orientacao.webp" alt="">
+        <p>“Vou realizar a coleta de sangue para o seu exame. É um procedimento rápido. Vou higienizar o local, fazer a
+          punção e coletar a amostra. Você pode sentir um pequeno desconforto. Caso sinta tontura ou qualquer mal-estar,
+          me avise imediatamente.”</p>
+      </div>
     </curso-destaque>
 
     <p>Vale destacar que essas são orientações gerais para a coleta de amostras destinadas ao diagnóstico e
@@ -327,8 +315,8 @@
       que realiza a coleta verificar se toda a documentação necessária está presente e adequadamente preenchida antes da
       obtenção da amostra.</p>
 
-    <curso-saiba-mais>
-      <p>Consulte os formulários oficiais do Ministério da Saúde (MS) para solicitação e registro dos exames:</p>
+    <curso-saiba-mais
+      titulo="Consulte os formulários oficiais do Ministério da Saúde (MS) para solicitação e registro dos exames:">
       <ul>
         <li><a href="https://www.gov.br/aids/pt-br/sistemas-de-informacao/siscel" target="_blank" rel="noopener">CV HIV
             e CD4</a>.</li>

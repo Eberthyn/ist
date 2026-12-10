@@ -1389,3 +1389,82 @@ curso-cartoes.cartoes-tres .cartoes {
 curso-cartoes.cartoes-tres .cartao {
   min-height: 20rem;
 }
+
+/* ---- Esquema com item central e botões que abrem janelas (modal) ----
+   <div class="hub">
+     <a class="hub__item" href="#id-da-modal">Texto <i class="bi bi-hand-index-thumb-fill"></i></a>
+     … <p class="hub__centro">Texto central</p> …
+   </div>
+   Grade 3 × 3: o 5º elemento fica no centro. Use <span class="hub__vazio">
+   para deixar uma casa vazia. No celular, o centro vai para o topo e os
+   botões ficam em duas colunas.                                          */
+.hub {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 1.25rem;
+  width: min(100%, 40rem);
+  margin: 2.5rem auto;
+}
+
+.conteudo a.hub__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 7.5rem;
+  padding: 1rem 0.75rem;
+  border-radius: 0.375rem;
+  background: var(--cor-azul);
+  box-shadow: 0 3px 8px rgb(0 0 0 / 0.2);
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  color: var(--cor-branco);
+  transition: background 0.2s;
+}
+
+.conteudo a.hub__item:hover,
+.conteudo a.hub__item:focus-visible {
+  background: var(--cor-azul-escuro);
+  color: var(--cor-branco);
+}
+
+.hub__item .bi {
+  font-size: 1.4rem;
+}
+
+.conteudo .hub__centro {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  width: min(100%, 10rem);
+  margin: 0 auto !important;
+  align-self: center;
+  padding: 1rem;
+  border-radius: 50%;
+  background: var(--cor-verde-escuro);
+  font-family: var(--fonte-titulo);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--cor-branco);
+}
+
+@media (max-width: 575.98px) {
+  .hub {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+  .hub__centro {
+    grid-column: 1 / -1;
+    order: -1;
+  }
+  .hub__vazio {
+    display: none;
+  }
+}

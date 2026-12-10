@@ -70,11 +70,21 @@
         rotuloNav: `Resumo Módulo ${n}`,
       });
     }
+    if (modulo.atividade) {
+      doModulo({
+        tipo: "atividade",
+        ...modulo.atividade,
+        rotulo: "Atividades",
+        rotuloTrilha: "Atividade",
+        rotuloNav: `Atividades Módulo ${n}`,
+      });
+    }
   });
 
   if (config.encerramento) {
     nova({
       tipo: "encerramento",
+      modulo: config.modulos[config.modulos.length - 1],
       ...config.encerramento,
       rotulo: "Encerramento",
       rotuloNav: "Encerramento",
@@ -210,6 +220,6 @@
     criar,
     fonteHtml,
     criarModal,
-    abrirModal
+    abrirModal,
   });
 })();

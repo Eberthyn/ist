@@ -12,7 +12,7 @@
     montar() {
       const conteudo = [...this.childNodes];
       const modulo = atual && atual.modulo ? atual.modulo.numero : '';
-      const tema = this.attr('tema', atual && ['intro', 'resumo'].includes(atual.tipo) ? 'capa' : 'aula');
+      const tema = this.attr('tema', atual && ['intro', 'resumo', 'encerramento'].includes(atual.tipo) ? 'capa' : 'aula');
 
       this.dataset.tema = tema;
       this.innerHTML = `

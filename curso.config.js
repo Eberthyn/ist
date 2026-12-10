@@ -44,6 +44,7 @@ window.CURSO_CONFIG = {
         { titulo: "Cuidados com o usuário", arquivo: "modulo1/aula3.html" },
       ],
       resumo: { arquivo: "modulo1/resumo.html" },
+      atividade: { arquivo: "modulo1/atividade.html" },
     },
     {
       numero: 2,
@@ -70,6 +71,7 @@ window.CURSO_CONFIG = {
         },
       ],
       resumo: { arquivo: "modulo2/resumo.html" },
+      atividade: { arquivo: "modulo2/atividade.html" },
     },
     {
       numero: 3,
@@ -92,6 +94,7 @@ window.CURSO_CONFIG = {
         },
       ],
       resumo: { arquivo: "modulo3/resumo.html" },
+      atividade: { arquivo: "modulo3/atividade.html" },
     },
     {
       numero: 4,
@@ -115,6 +118,7 @@ window.CURSO_CONFIG = {
         },
       ],
       resumo: { arquivo: "modulo4/resumo.html" },
+      atividade: { arquivo: "modulo4/atividade.html" },
     },
     {
       numero: 5,
@@ -135,8 +139,9 @@ window.CURSO_CONFIG = {
         { titulo: "Tipos de exames e POP", arquivo: "modulo5/aula4.html" },
       ],
       resumo: { arquivo: "modulo5/resumo.html" },
+      atividade: { arquivo: "modulo5/atividade.html" },
     },
   ],
 
-  encerramento: {},
+  encerramento: { arquivo: "encerramento.html" },
 };

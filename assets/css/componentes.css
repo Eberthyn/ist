@@ -1463,3 +1463,113 @@ curso-cartoes.cartoes-tres .cartao {
 .pontos__regiao:focus-visible {
   box-shadow: 0 0 0 3px var(--cor-verde);
 }
+
+/* ---- Questão de múltipla escolha (<curso-quiz>) ----------------------- */
+.quiz {
+  margin: 2.5rem 0;
+  padding: 0;
+  border: 0;
+}
+
+.quiz__numero {
+  float: none;
+  width: auto;
+  margin: 0 0 0.25rem;
+  font-family: var(--fonte-texto);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--cor-rosa-forte);
+}
+
+.conteudo .quiz__enunciado p {
+  margin-bottom: 1rem;
+}
+
+.quiz__alternativas {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.quiz__alternativa + .quiz__alternativa {
+  margin-top: 0.35rem;
+}
+
+.quiz__rotulo {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.quiz__opcao {
+  flex: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin-top: 0.4rem;
+  accent-color: var(--cor-azul);
+  cursor: pointer;
+}
+.quiz__opcao:focus-visible {
+  outline: 3px solid var(--cor-verde);
+  outline-offset: 2px;
+}
+
+.quiz__alternativa--correta .quiz__opcao {
+  accent-color: #2e9e5b;
+}
+.quiz__alternativa--incorreta .quiz__opcao {
+  accent-color: #a61c1c;
+}
+.quiz__alternativa--correta .quiz__rotulo {
+  color: #1f7a45;
+}
+.quiz__alternativa--incorreta .quiz__rotulo {
+  color: #a61c1c;
+}
+
+.quiz__feedback {
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  border-left: 5px solid;
+  border-radius: 0.25rem;
+  font-size: 1.05rem;
+}
+.quiz__feedback--correta {
+  border-color: #2e9e5b;
+  background: #e9f6ee;
+}
+.quiz__feedback--incorreta {
+  border-color: #a61c1c;
+  background: #fbeaea;
+}
+.conteudo .quiz__feedback p:last-child {
+  margin-bottom: 0;
+}
+
+/* Chamada no topo das atividades ("Agora é com você!…") */
+.conteudo .atividade__chamada {
+  font-weight: 700;
+  color: var(--cor-verde-escuro);
+}
+
+/* ---- Encerramento: caixas "avaliação final" e "matrícula" ------------- */
+.encerramento-acoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1.25rem;
+  width: min(100%, 34rem);
+  margin: 2.5rem auto 1rem;
+}
+.encerramento-acoes__item {
+  padding: 1.25rem 1.5rem;
+  border: 1px dashed rgba(255, 255, 255, 0.85);
+  border-radius: 0.5rem;
+  text-align: center;
+}
+.conteudo .encerramento-acoes__item p {
+  margin-bottom: 0.75rem;
+}
+.conteudo .encerramento-acoes__item a {
+  font-weight: 800;
+  color: inherit;
+}

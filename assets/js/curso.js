@@ -52,6 +52,7 @@
     "assets/js/componentes/fases.js",
     "assets/js/componentes/modal.js",
     "assets/js/componentes/pontos.js",
+    "assets/js/componentes/quiz.js",
     // layout completo (por último: usa os anteriores)
     "assets/js/componentes/pagina.js",
   ];

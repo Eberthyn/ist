@@ -76,6 +76,8 @@ window.CURSO_CONFIG = {
     {
       numero: 3,
       titulo: "Diagnósticos das hepatites A, B, C, D e E",
+      tituloBanner:
+        'Diagnósticos das hepatites A, B, C, D <span class="minuscula">e</span> E',
       introducao: { arquivo: "modulo3/introducao.html" },
       aulas: [
         {
@@ -99,7 +101,7 @@ window.CURSO_CONFIG = {
     {
       numero: 4,
       titulo:
-        "Diretrizes para o diagnóstico da gonorreia, da clamídia e de outras IST",
+        "Diretrizes para o diagnóstico da gonorreia, da clamídia, HTLV e de outras IST",
       introducao: { arquivo: "modulo4/introducao.html" },
       aulas: [
         {

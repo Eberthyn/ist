@@ -78,8 +78,12 @@
   pointer-events: none;
 }
 
-.banner__arte--esq { left: 0; }
-.banner__arte--dir { right: 0; }
+.banner__arte--esq {
+  left: 0;
+}
+.banner__arte--dir {
+  right: 0;
+}
 
 .banner__texto {
   position: relative;
@@ -102,8 +106,12 @@
   border-top: 1px solid currentColor;
 }
 
-.banner__titulo::before { margin-bottom: 1.4rem; }
-.banner__titulo::after { margin-top: 1.4rem; }
+.banner__titulo::before {
+  margin-bottom: 1.4rem;
+}
+.banner__titulo::after {
+  margin-top: 1.4rem;
+}
 
 .banner__chamada {
   margin-bottom: 0.4rem;
@@ -140,7 +148,10 @@
   height: min(85%, 26vw);
 }
 
-.banner--grande .banner__arte--dir { top: auto; bottom: 0; }
+.banner--grande .banner__arte--dir {
+  top: auto;
+  bottom: 0;
+}
 
 .banner--grande .banner__chamada {
   font-size: clamp(1.5rem, 0.9rem + 2.6vw, 2.75rem);
@@ -169,12 +180,18 @@
 
 /* Em telas menores a arte vira detalhe de fundo */
 @media (max-width: 991.98px) {
-  .banner__arte { opacity: 0.25; }
+  .banner__arte {
+    opacity: 0.25;
+  }
 }
 
 @media (max-width: 575.98px) {
-  .banner { min-height: 16rem; }
-  .banner--grande { min-height: 24rem; }
+  .banner {
+    min-height: 16rem;
+  }
+  .banner--grande {
+    min-height: 24rem;
+  }
 }
 
 /* ---- Estrutura menu + conteúdo ------------------------------------ */
@@ -229,7 +246,9 @@ curso-menu {
 }
 
 @media (min-width: 992px) {
-  .menu__corpo { padding-top: 3.25rem; }
+  .menu__corpo {
+    padding-top: 3.25rem;
+  }
 }
 
 .menu a {
@@ -360,4 +379,9 @@ curso-menu {
 
 .rodape img {
   width: 67.5rem;
+}
+
+/* Palavra que não segue a caixa alta do banner (ex.: "D e E") */
+.banner__modulo .minuscula {
+  text-transform: none;
 }

@@ -1402,7 +1402,7 @@ curso-cartoes.cartoes-tres .cartoes {
 }
 
 curso-cartoes.cartoes-tres .cartao {
-  min-height: 20rem;
+  min-height: 25rem;
 }
 
 /* ---- Imagem com áreas clicáveis (<curso-pontos>) ---------------------- */
@@ -1572,4 +1572,76 @@ curso-cartoes.cartoes-tres .cartao {
 .conteudo .encerramento-acoes__item a {
   font-weight: 800;
   color: inherit;
+}
+
+/* ---- Verso dos cartões: texto longo sem cortar o início --------------- */
+/* As margens automáticas centralizam o conteúdo quando ele cabe e, quando
+   não cabe, deixam começar do topo (com justify-content: center o início
+   ficava escondido acima da área de rolagem). */
+/* ---- Verso dos cartões: ícone fixo embaixo, texto centralizado -------- */
+/* O texto ocupa o espaço acima do ícone e fica centralizado nele (margens
+   automáticas). Se não couber, só o texto rola (começando do topo) e o
+   ícone continua visível no rodapé do cartão. */
+.cartao__verso {
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.cartao__verso > .cartao__texto {
+  min-height: 0;
+  margin-block: auto;
+  overflow-y: auto;
+}
+
+.cartao__verso > .bi {
+  flex-shrink: 0;
+}
+
+/* Listas no verso: alinhadas à esquerda, com espaço entre os itens */
+.cartao__texto ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  text-align: left;
+}
+
+.cartao__texto li + li {
+  margin-top: 0.6rem;
+}
+
+.cartao__texto ul + p {
+  margin-top: 0.9rem;
+}
+
+/* ---- Figura ao lado do texto (imagem pequena à esquerda) -------------- */
+.figura-lateral {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 2.5rem 0;
+}
+.figura-lateral > curso-figura {
+  flex: 0 0 11rem;
+}
+.figura-lateral .figura {
+  width: 100%;
+  margin: 0;
+}
+.conteudo .figura-lateral > p {
+  margin: 0;
+}
+
+@media (max-width: 575.98px) {
+  .figura-lateral {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .figura-lateral > curso-figura {
+    flex-basis: auto;
+    width: min(100%, 11rem);
+  }
+}
+
+/* Título da figura centralizado: <curso-figura class="titulo-centro"> */
+.titulo-centro .figura__titulo {
+  text-align: center;
 }
